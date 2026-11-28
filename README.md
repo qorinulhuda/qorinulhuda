@@ -52,8 +52,7 @@
 | Domain | Stack |
 | :--- | :--- |
 | **Statistical & Econometric Analysis** | **R** (`tidyverse`, `psych`, `deaR`, `Benchmarking`), **Stata**, **SPSS** |
-| **Automation, Scripting & Spreadsheets** | **Python**, **JavaScript**, **Excel / VBA**, **Google Apps Script**, **SQL** |
-| **Systems & Web** | **Rust** *(learning)*, **HTML / GitHub Pages**, **AutoCAD** |
+| **Automation, Scripting & Spreadsheets** | **Python**, **JavaScript**, **Excel / VBA**, **Google Apps Script**|
 
 <p align="left">
   <a href="https://github.com/qorinulhuda">
@@ -72,15 +71,6 @@
     <img src="https://is2-ssl.mzstatic.com/image/thumb/Purple126/v4/a8/fd/5a/a8fd5a84-c6f1-355f-3b9f-6e86598efaa3/XCEL.png/1200x630bb.png" alt="Excel" height="32" />
   </a>
 </p>
-
----
-
-## 🦀 Rust Project Ideas to Explore
-
-1. **Fast CSV / Parquet Schema & Anomaly Validator CLI:** A high-speed command-line tool using `polars` or `csv` + `serde` to check missing values, type drift, and outlier rules across large survey or operational tables before running R or Stata models.
-2. **Log Parser & Suspicious Access Aggregator:** A streaming parser for authentication or web access logs that flags brute-force patterns, unusual hours, and top source IPs, exporting clean summaries to JSON or CSV.
-3. **Automated Excel / Report File Watch & Archiver:** A background utility (`notify` + `chrono` + `zip`) that watches incoming workbook drops, normalizes filenames, computes SHA-256 checksums, and archives dated snapshots.
-4. **Econometric Matrix & Distance Utility Crate:** A small Rust module with `ndarray` or `nalgebra` to benchmark pairwise distance matrices or fast bootstrap resampling alongside R scripts.
 
 ---
 
