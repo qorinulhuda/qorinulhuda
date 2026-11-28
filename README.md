@@ -17,10 +17,10 @@
 
 ## 📌 About Me
 
-* 🔐 Working in **Cybersecurity** with a strong foundation in quantitative data analysis and automation
-* 🌱 Expanding practical workflows in **Python**, **JavaScript**, and **Rust**
-* 🤝 Open to collaborating on **Data Automation**, **Data Analytics**, and **Applied Econometrics**
-* 🦀 Exploring **Rust** project ideas for fast data pipelines, CLI utilities, and security tooling
+* 🔐 Working in **Badan Pusat Statistik** as Statistician
+* 🌱 Expanding practical workflows in **R**, **Stata**, **SPSS**, and **Excel**
+* 🤝 Open to collaborating on **Paper Project**, **Data Analytics**, and **Applied Econometrics**
+* 🦀 My Portofolio on **[https://qorinulhuda.github.io/portofolio/]**
 * 🌐 Official Homepage: **[https://qorinulhuda.github.io/](https://qorinulhuda.github.io/)**
 * 📫 Reach me at: **[qorinulhudaofficial12@gmail.com](mailto:qorinulhudaofficial12@gmail.com)**
 
